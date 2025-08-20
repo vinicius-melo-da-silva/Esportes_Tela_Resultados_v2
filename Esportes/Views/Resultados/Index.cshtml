@@ -1,0 +1,32 @@
+﻿@model List<Esportes.Models.ResultadoAtleta>
+
+<h2>Resultados dos Atletas</h2>
+
+<p>
+    <a asp-action="Criar" class="btn btn-primary">Cadastrar Novo Resultado</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Atleta</th>
+            <th>Prova</th>
+            <th>Edição</th>
+            <th>Resultado</th>
+            <th>Medalha</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.NomeAtleta</td>
+                <td>@item.NomeProva</td>
+                <td>@item.AnoEdicao</td>
+                <td>@item.Resultado</td>
+                <td>@item.Medalha</td>
+            </tr>
+        }
+    </tbody>
+
+</table>

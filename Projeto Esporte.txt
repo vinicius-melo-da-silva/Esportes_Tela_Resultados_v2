@@ -1,0 +1,37 @@
+Projeto Esporte
+
+Extensão do MySql.Data: 
+
+Models:
+- Atletas.cs 
+- Cidades.cs 
+- Edicoes 
+
+- Criado pasta data com classe "Database", onde consta a conexão com o banco
+
+Controller
+EdicaoController 
+
+View da EdicaoController 
+- Index: 
+- Atleta 
+- Detalhes 
+
+Controller
+AtletasController. 
+
+View da AtletasController. 
+- Criar 
+
+Controller
+ResultadoController.
+
+View da ResultadoController
+- Index
+- Criar
+
+Models Adicionadas:
+- Prova
+- ResultadoAtleta
+
+Ajustado a Views -> Shared -> _Layout.cshtml

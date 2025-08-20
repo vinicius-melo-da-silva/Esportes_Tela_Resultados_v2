@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\3bmod\\Desktop\\Esportes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\views\\resultados\\criar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\views\\resultados\\criar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\controllers\\resultadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\controllers\\resultadoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\models\\edicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\models\\edicao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\models\\atletas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\models\\atletas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\models\\cidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\models\\cidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|c:\\users\\3bmod\\desktop\\esportes\\esportes\\models\\resultadoatleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED64A616-1C75-4153-A133-4875452E5C6E}|Esportes\\Esportes.csproj|solutionrelative:esportes\\models\\resultadoatleta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edicao.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Edicao.cs",
+              "RelativeDocumentMoniker": "Esportes\\Models\\Edicao.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Edicao.cs",
+              "RelativeToolTip": "Esportes\\Models\\Edicao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:37:20.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Atletas.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Atletas.cs",
+              "RelativeDocumentMoniker": "Esportes\\Models\\Atletas.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Atletas.cs",
+              "RelativeToolTip": "Esportes\\Models\\Atletas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:25:49.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cidade.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Cidade.cs",
+              "RelativeDocumentMoniker": "Esportes\\Models\\Cidade.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\Cidade.cs",
+              "RelativeToolTip": "Esportes\\Models\\Cidade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:19:41.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ResultadoAtleta.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\ResultadoAtleta.cs",
+              "RelativeDocumentMoniker": "Esportes\\Models\\ResultadoAtleta.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Models\\ResultadoAtleta.cs",
+              "RelativeToolTip": "Esportes\\Models\\ResultadoAtleta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:16:29.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultadosController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Controllers\\ResultadosController.cs",
+              "RelativeDocumentMoniker": "Esportes\\Controllers\\ResultadosController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Controllers\\ResultadosController.cs",
+              "RelativeToolTip": "Esportes\\Controllers\\ResultadosController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwDwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:11:24.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Criar.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Views\\Resultados\\Criar.cshtml",
+              "RelativeDocumentMoniker": "Esportes\\Views\\Resultados\\Criar.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Esportes\\Esportes\\Views\\Resultados\\Criar.cshtml",
+              "RelativeToolTip": "Esportes\\Views\\Resultados\\Criar.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFEAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T00:13:14.323Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
